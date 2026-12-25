@@ -1,11 +1,18 @@
 import { Pool } from 'pg';
 import dotenv from 'dotenv';
+import fs from 'fs';
+import path from 'path';
 
 dotenv.config();
 
+const caCertPath = path.join(__dirname, '../../prod-ca-2021.crt');
+const sslConfig = fs.existsSync(caCertPath)
+  ? { rejectUnauthorized: true, ca: fs.readFileSync(caCertPath).toString() }
+  : { rejectUnauthorized: false };
+
 export const pool = new Pool({
   connectionString: process.env.DATABASE_URL,
-  ssl: { rejectUnauthorized: false },
+  ssl: sslConfig,
   max: 20,
   idleTimeoutMillis: 30000,
   connectionTimeoutMillis: 30000,
