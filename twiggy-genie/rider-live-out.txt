@@ -1,0 +1,21 @@
+register ok
+AI/MCP order placed: 024f131f (this is exactly what the Genie chat does)
+status @15s: ACCEPTED
+status @30s: ACCEPTED
+status @45s: ACCEPTED
+status @60s: ACCEPTED
+status @75s: PREPARING
+status @90s: PREPARING
+status @105s: PREPARING
+status @120s: PREPARING
+status @135s: PREPARING
+status @150s: PREPARING
+status @165s: PREPARING
+status @180s: PREPARING
+status @195s: OUT_FOR_DELIVERY
+rider assigned: Venkat Rao (+91 9485413421)
+GPS sample 1: lat=13.04221 lng=77.61355 at 2026-12-22T15:42:30.753Z
+GPS sample 2 (+8s): lat=13.043884 lng=77.614126 at 2026-12-22T15:42:42.744Z
+RIDER IS MOVING LIVE (coordinates changed between samples) — the map marker will glide along the route
+notifications for this AI order so far: 4 (latest: 🛵 Rider On The Way!)
+RIDER LIVE TEST DONE

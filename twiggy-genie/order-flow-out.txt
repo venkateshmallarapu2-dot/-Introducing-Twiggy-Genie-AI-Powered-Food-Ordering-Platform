@@ -1,0 +1,17 @@
+
+register ok
+add to cart ok (D0001)
+preview ok, total 373, confirm 7a782068
+placed ok, order 3f34db6e, eta 45
+notifications after place: count 1 unread 1
+rider route correctly refuses before pickup
+status after 20s: ACCEPTED
+notifications now: count 2 unread 2
+status after ~80s: PREPARING
+status after ~205s: OUT_FOR_DELIVERY
+rider assigned: Mohammed Ali (+91 9129842466) at 13.04221,77.61355 status OUT_FOR_DELIVERY
+  notification: ??µ Rider On The Way! (read=False)
+  notification: ??®‚?ç?ç≥ Food Being Prepared (read=False)
+  notification: ?ç≥ Order Accepted (read=False)
+  notification: ‚?? Order Placed! (read=False)
+ORDER FLOW TEST DONE

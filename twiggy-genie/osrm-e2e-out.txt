@@ -1,0 +1,18 @@
+1) R001 "Chaat Hub 1" lat=13.042210 lng=77.613550 has_coords=true
+2) OSRM road route: 9.9 km, 14 min travel (polyline 946 chars) source=osrm
+3) Frontend proxy R001: lat=13.042210 lng=77.613550 city=Bengaluru
+4a) Invalid lat "nan" -> HTTP 400 (expect 400): lat and lng are required numeric values
+4b) Invalid lat=999 -> HTTP 400 (expect 400): lat/lng out of valid range (-90..90, -180..180)
+4c) Valid GPS lat=13.042 lng=77.613 -> HTTP 200 ok=true
+5) Preview ETA: 35 min (uses haversine in backend; OSRM in frontend map)
+5) Order placed: 0f7fc15e eta=35
+6) Rider info for map: name=Ravi Kumar lat=13.055 lng=77.625
+6) GPS updated to second fix: lat=13.055 (moved=true)
+7) / -> HTTP 200
+7) /orders -> HTTP 200
+7) /restaurant -> HTTP 200
+7) /rider -> HTTP 200
+7) /notifications -> HTTP 200
+7) /help -> HTTP 200
+7) /settings -> HTTP 200
+7) /orders/0f7fc15e-8e09-4d97-b679-92be3c64552c/track -> HTTP 200

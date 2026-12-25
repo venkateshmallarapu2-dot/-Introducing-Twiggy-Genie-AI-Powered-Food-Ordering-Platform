@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: twiggy-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install && npm run build && npm run db:migrate:all && npm run seed
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: NODE_ENV
+        value: production
+      - key: FRONTEND_URL
+        sync: false
+      - key: MCP_SERVER_URL
+        sync: false
+      - key: PORT
+        value: 4000
+
+  - type: web
+    name: twiggy-mcp
+    runtime: node
+    rootDir: mcp-server
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: BACKEND_URL
+        sync: false
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 4001

@@ -1,0 +1,12 @@
+
+register ok
+lat/lng saved (old NaN repro path)
+cart add ok
+preview ok: eta 35 total 716
+DIRECT PLACE ok: order d9be126d eta 35
+history after direct place: 1 order(s)
+mcp initialize ok, session 45a20b57-761d-4817-907f-04df6ceec299
+mcp add_to_cart ok: 
+history after MCP place: 1 order(s)
+  order d9be126d PLACED eta 35 total 716.00
+PLACE FIX TEST DONE

@@ -1,0 +1,47 @@
+{
+  "name": "twiggy-genie-backend",
+  "version": "1.0.0",
+  "description": "Twiggy Genie – Commerce API",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "seed": "ts-node src/scripts/seed.ts",
+    "db:migrate":  "ts-node src/scripts/migrate.ts",
+    "db:migrate2": "ts-node src/scripts/migrate2.ts",
+    "db:migrate3": "ts-node src/scripts/migrate3.ts",
+    "db:migrate4": "ts-node src/scripts/migrate4.ts",
+    "db:migrate5": "ts-node src/scripts/migrate5.ts",
+    "db:migrate6": "ts-node src/scripts/migrate6.ts",
+    "db:migrate7": "ts-node src/scripts/migrate7.ts",
+    "db:migrate8": "ts-node src/scripts/migrate8.ts",
+    "db:migrate:all": "npm run db:migrate && npm run db:migrate2 && npm run db:migrate3 && npm run db:migrate4 && npm run db:migrate5 && npm run db:migrate6 && npm run db:migrate7 && npm run db:migrate8",
+    "test": "ts-node --transpile-only src/tests/guardrails.test.ts",
+    "test:live": "ts-node --transpile-only src/tests/budget_gate.test.ts && ts-node --transpile-only src/tests/guard_integration.test.ts",
+    "test:all": "npm run test && npm run test:live"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-validator": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.12.0",
+    "socket.io": "^4.8.4",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^20.14.9",
+    "@types/pg": "^8.11.6",
+    "@types/uuid": "^10.0.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.5.3"
+  }
+}

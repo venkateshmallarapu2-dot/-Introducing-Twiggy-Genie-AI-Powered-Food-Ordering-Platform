@@ -1,0 +1,26 @@
+customer registered + location saved
+staff(r001) + rider(rider1) logged in
+permissions: customer->staff 403, customer->rider 403, rider->staff 403 (expect 403)
+order placed 258775e7 total 716 eta 35
+second order placed 7782bd7d (reject path)
+staff lists: new=2 preparing=2 ready=0 completed=10
+accept -> CONFIRMED
+prepare -> PREPARING
+ready -> FOOD_READY
+handover -> RIDER_ASSIGNED
+reject second order -> REJECTED
+rider available=1 active=0 history=1
+accept delivery -> ACCEPTED
+arrived restaurant -> AT_RESTAURANT
+picked up -> PICKED_UP
+rider GPS fix1 13.05,77.62 -> fix2 13.06,77.63 moved=true
+start delivery -> ON_THE_WAY
+reached customer -> ARRIVING_SOON
+delivered -> DELIVERED
+final status=DELIVERED history_len=9
+history: PLACED@16:24:28 -> CONFIRMED@16:24:36 -> PREPARING@16:24:38 -> FOOD_READY@16:24:40 -> RIDER_ASSIGNED@16:24:42 -> PICKED_UP@16:24:49 -> ON_THE_WAY@16:24:56 -> ARRIVING_SOON@16:24:58 -> DELIVERED@16:25:00
+notifications (11): delivered, rider_approaching, out_for_delivery, rider_picked_up, order_rejected, rider_assigned, food_ready, preparing, order_confirmed, order_placed, order_placed
+ALL lifecycle notification types present
+rejected order status=REJECTED note="Rejected by restaurant: Dosa batter finished"
+rider after delivery: history contains 2 delivered assignment(s)
+LIFECYCLE TEST DONE
