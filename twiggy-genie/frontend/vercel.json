@@ -2,10 +2,5 @@
   "framework": "nextjs",
   "buildCommand": "npm run build",
   "outputDirectory": ".next",
-  "installCommand": "npm install",
-  "env": {
-    "NEXT_PUBLIC_API_URL": "@twiggy_api_url",
-    "NEXT_PUBLIC_MCP_URL": "@twiggy_mcp_url",
-    "GEMINI_API_KEY": "@gemini_api_key"
-  }
+  "installCommand": "npm install"
 }
